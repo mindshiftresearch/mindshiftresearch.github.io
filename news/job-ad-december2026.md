@@ -1,5 +1,5 @@
 ---
-title: MindShift awarded funding by Riksbankens Jubileumsfond
+title: We are hiring!
 date: 2026-12-03
 summary: We are recruiting a Research Assistant in Computational Linguistics at the University of Gothenburg to join the MindShift project.
 category: announcement
