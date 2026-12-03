@@ -24,7 +24,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add news/*.html publications/*.html news.html publications.html
+          git add -A -- news/ publications/ news.html publications.html
           if ! git diff --cached --quiet; then
             git commit -m 'Generate news and publication pages'
             git push
